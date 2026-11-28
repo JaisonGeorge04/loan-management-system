@@ -34,7 +34,7 @@ The primary objective of this project is to minimize manual work in loan process
 
 ## Outcome
 
-This project strengthened my practical understanding of full-stack web development, Django application development, database integration, and problem-solving, while providing hands-on experience in building real-world business applications.
+This project strengthened my practical understanding of full-stack web development, Django application development, database integration, and problem-solving, while giving me hands-on experience in building real-world business applications.
 
 ---
 
