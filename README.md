@@ -3,7 +3,7 @@
 ## Overview
 
 The Loan Management System is a web-based application designed to simplify and automate loan application processing, customer management, and loan tracking. It provides administrators with an organized platform to manage customer information, review loan applications, monitor approval statuses, and maintain financial records efficiently.
-
+ 
 ## Features
  
 - Customer registration and management
