@@ -30,7 +30,7 @@ The primary objective of this project is to minimize manual work in loan process
 - Implemented customer and loan management modules.
 - Integrated and managed the SQLite database.
 - Handled data processing and record management.
-- Improved application workflows and overall usability.
+- Improved application workflows and overall usability. 
 
 ## Outcome
 
